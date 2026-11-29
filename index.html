@@ -271,6 +271,8 @@
     .thumb-cookie::after { content:''; position:absolute; top:-20%; right:-5%; width:220px; height:220px; background:radial-gradient(circle, rgba(126,184,201,0.16) 0%, transparent 70%); pointer-events:none; }
 
     .thumb-client { background: linear-gradient(135deg, #0d0f14 0%, #13161e 100%); }
+    .thumb-playbook { background: linear-gradient(135deg, #0d0f14 0%, #13161e 100%); }
+    .thumb-playbook::after { content:''; position:absolute; top:-20%; right:-5%; width:220px; height:220px; background:radial-gradient(circle, rgba(200,169,110,0.16) 0%, transparent 70%); pointer-events:none; }
     .thumb-client::after { content:''; position:absolute; top:-20%; right:-5%; width:220px; height:220px; background:radial-gradient(circle, rgba(123,196,127,0.16) 0%, transparent 70%); pointer-events:none; }
     .thumb-title {
       font-family: 'Playfair Display', serif;
@@ -588,7 +590,7 @@
     <div class="hero-tag">Data Analyst · Credit Risk, Product & CRM Analytics</div>
     <h1>Taofeek<br/><span class="name-highlight">Salami</span></h1>
     <p class="hero-text">
-      I analyze customer, credit risk, and product data to uncover default risk, churn, and growth opportunities. Using SQL, Python, Excel, and Tableau, I transform raw data into actionable insights, validating findings with statistical analysis and experimentation to help businesses understand what is happening, why it is happening, and where action is needed.
+      I analyse customer, credit risk, and product data to uncover default risk, churn, and growth opportunities. Using SQL, Python, Excel, and Tableau, I transform raw data into actionable insights, validating findings with statistical analysis and experimentation to help businesses understand what is happening, why it is happening, and where action is needed.
     </p>
     <p class="hero-text hero-availability">
       Open to global remote Data Analyst, contract, and project-based analytics opportunities.
@@ -651,7 +653,7 @@
           </div>
   
           <div class="service-description">
-            Analyze customer behavior to identify churn risk, retention patterns,
+            Analyse customer behaviour to identify churn risk, retention patterns,
             valuable segments, and revenue that may be at risk.
           </div>
   
@@ -672,7 +674,7 @@
           </div>
   
           <div class="service-description">
-            Analyze product usage and experiment data to identify what drives engagement, adoption, and growth — validated through statistical testing rather than assumption.
+            Analyse product usage and experiment data to identify what drives engagement, adoption, and growth — validated through statistical testing rather than assumption.
           </div>
   
           <ul class="service-list">
@@ -808,17 +810,48 @@
         <div class="project-body">
           <div class="project-badges">
             <span class="badge badge-excel">Excel</span>
-            <span class="badge badge-mysql">KoboToolbox</span>
+            <span class="badge badge-mysql">Word</span>
             <span class="badge badge-complete">Delivered</span>
           </div>
           <div class="project-title">Baseline Survey Analysis — Private Client</div>
-          <div class="project-desc">End-to-end analysis of a 788-record, 221-column KoboToolbox export covering three respondent groups, built entirely in Excel at the client's request. Delivered the untouched raw data, a cleaned table for each group, a cleaning log, a data-quality summary with record reconciliation, t-tests, ANOVA and chi-square tests with effect sizes and a Bonferroni threshold, coded open-ended responses, an interactive dashboard and a written report. Every result is a formula traceable to the cleaned data. Also wrote a step-by-step guide so a colleague could reproduce the analysis.</div>
+          <div class="project-desc">End-to-end analysis of a 788-record, 221-column KoboCollect export covering three respondent groups, built entirely in Excel at the client's request. Delivered the untouched raw data, a cleaned table for each group, a cleaning log, a data-quality summary with record reconciliation, t-tests, ANOVA and chi-square tests with effect sizes and a Bonferroni threshold, coded open-ended responses and an interactive dashboard. Every result is a formula traceable to the cleaned data. Then wrote the full report in Word at the client's request (methodology, results, recommendations and appendices), and a step-by-step guide so a colleague could reproduce the analysis.</div>
           <div class="project-footer">
-            <span class="project-link">Client work · October 2026</span>
+            <span class="project-link">Client work · September–November 2026</span>
             <span class="project-number">01</span>
           </div>
         </div>
       </div>
+    </div>
+  </section>
+    <!-- ═══ HOW I WORK ═══ -->
+    <section>
+      <div class="section-label reveal">How I Work</div>
+      <h2 class="reveal">Data Analysis Playbook</h2>
+      <p class="featured-note reveal">The public standard every project on this page follows, with automated checks that verify each published figure.</p>
+    <div class="projects-grid reveal" id="playbook-grid" style="max-width:440px; grid-template-columns:1fr;">
+      <a class="project-card" href="https://github.com/HarjiiBoss/analytics-playbook" target="_blank">
+        <div class="project-thumb thumb-playbook">
+          <div class="thumb-title">Data Analysis<br/><span>Playbook</span><br/>Versioned standard</div>
+          <div class="thumb-stats">
+            <div><div class="thumb-stat-number">v3.6.8</div><div class="thumb-stat-label">Current version</div></div>
+            <div><div class="thumb-stat-number">5</div><div class="thumb-stat-label">Check tools</div></div>
+            <div><div class="thumb-stat-number">6</div><div class="thumb-stat-label">Project phases</div></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-badges">
+            <span class="badge badge-python">Python</span>
+            <span class="badge badge-sql">Git</span>
+            <span class="badge badge-mysql">GitHub</span>
+          </div>
+          <div class="project-title">Data Analysis Playbook</div>
+          <div class="project-desc">A public, versioned standard for end-to-end analytics projects: scoping, data provenance, analysis rules fixed before outcomes are seen, chart selection and publication. Five Python check tools run as pre-commit hooks: they verify every figure in a write-up against the output it came from, re-run notebooks from a fresh kernel, check every chart against the chart rules and block template text before publishing.</div>
+          <div class="project-footer">
+            <span class="project-link">Jul 2026 – present · View on GitHub →</span>
+            <span class="project-number">01</span>
+          </div>
+        </div>
+      </a>
     </div>
   </section>
     <!-- ═══ ADDITIONAL PROJECTS ═══ -->
@@ -947,7 +980,7 @@
             <span class="badge badge-complete">Complete</span>
           </div>
           <div class="project-title">Customer & Product Performance Analysis</div>
-          <div class="project-desc">Evaluates customer concentration risk, pricing imbalance, and revenue dependency within a wholesale distribution environment. Identified 17 inactive accounts representing untapped revenue and pricing outliers skewing the catalog average.</div>
+          <div class="project-desc">Evaluates customer concentration risk, pricing imbalance, and revenue dependency within a wholesale distribution environment. Identified 17 inactive accounts representing untapped revenue and pricing outliers skewing the catalogue average.</div>
           <div class="project-footer">
             <span class="project-link">View Project →</span>
             <span class="project-number">05</span>
@@ -1009,7 +1042,9 @@
           Completed the Data Analysis &amp; Visualization track of the Federal
           Government's 3MTT programme, run by the National Information
           Technology Development Agency. The Fintech Credit Risk Analysis was
-          developed as the programme's capstone project.
+          developed as the programme's capstone project, and was selected as one
+          of Kwara State's top 10 finalists for the 3MTT Airtel NextGen Knowledge
+          Showcase 2.0 (Financial Inclusion track).
           Credential ID FE/24/6761781046.
         </div>
 
