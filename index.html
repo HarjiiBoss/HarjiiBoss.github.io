@@ -214,6 +214,11 @@
       background: var(--border);
       border: 1px solid var(--border);
     }
+    /* Featured Case Studies: fixed 2 x 2 so four cards never leave one alone on a row */
+    #featured-projects-grid { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 760px) {
+      #featured-projects-grid { grid-template-columns: 1fr; }
+    }
     .project-card {
       background: var(--surface);
       display: flex;
@@ -300,6 +305,7 @@
       font-weight: 900;
       color: var(--accent);
       line-height: 1;
+      white-space: nowrap; /* keep values such as "−5.16 pp" on one line */
     }
     .thumb-stat-label {
       font-family: 'DM Mono', monospace;
@@ -719,7 +725,7 @@
           <div class="thumb-title">GA4 Funnel<br/><span>Where to Test</span><br/>First</div>
           <div class="thumb-stats">
             <div><div class="thumb-stat-number">360,129</div><div class="thumb-stat-label">Sessions</div></div>
-            <div><div class="thumb-stat-number">78.61%</div><div class="thumb-stat-label">End without viewing an item</div></div>
+            <div><div class="thumb-stat-number">78.61%</div><div class="thumb-stat-label">No item viewed</div></div>
             <div><div class="thumb-stat-number">−5.16 pp</div><div class="thumb-stat-label">New-visitor gap</div></div>
           </div>
         </div>
