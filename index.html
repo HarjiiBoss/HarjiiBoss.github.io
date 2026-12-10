@@ -277,6 +277,8 @@
     /* GA4 funnel green glow */
     .thumb-ga4 { background: linear-gradient(135deg, #0d0f14 0%, #13161e 100%); }
     .thumb-ga4::after { content:''; position:absolute; top:-20%; right:-5%; width:220px; height:220px; background:radial-gradient(circle, rgba(109,191,138,0.16) 0%, transparent 70%); pointer-events:none; }
+    .thumb-crm { background: linear-gradient(135deg, #0d0f14 0%, #13161e 100%); }
+    .thumb-crm::after { content:''; position:absolute; top:-20%; right:-5%; width:220px; height:220px; background:radial-gradient(circle, rgba(200,169,110,0.16) 0%, transparent 70%); pointer-events:none; }
 
     .thumb-client { background: linear-gradient(135deg, #0d0f14 0%, #13161e 100%); }
     .thumb-playbook { background: linear-gradient(135deg, #0d0f14 0%, #13161e 100%); }
@@ -344,6 +346,7 @@
     .badge-tableau { color: #e8a87c;        border-color: rgba(232,168,124,0.3); background: rgba(232,168,124,0.07); }
     .badge-python  { color: #7eb8c9;        border-color: rgba(126,184,201,0.3); background: rgba(126,184,201,0.07); }
     .badge-bigquery { color: var(--accent2); border-color: rgba(126,184,201,0.3); background: rgba(126,184,201,0.07); }
+    .badge-duckdb   { color: var(--accent2); border-color: rgba(126,184,201,0.3); background: rgba(126,184,201,0.07); }
     .badge-complete { color: var(--green);  border-color: rgba(109,191,138,0.3); background: rgba(109,191,138,0.07); }
     .project-title {
       font-family: 'Playfair Display', serif;
@@ -717,9 +720,35 @@
     <section>
       <div class="section-label">Portfolio</div>
       <h2>Featured Case Studies</h2>
-      <p class="featured-note reveal">A selection of projects demonstrating how I apply data analytics to solve Credit Risk, Product, and CRM challenges across Fintech, E-commerce, Mobile Gaming, and Telecom.</p>
+      <p class="featured-note reveal">A selection of projects demonstrating how I apply data analytics to solve Credit Risk, Product, and CRM challenges across Fintech, E-commerce, Online Retail, and Mobile Gaming.</p>
     <div class="projects-grid reveal" id="featured-projects-grid">
-      <!-- Featured 01 — GA4 E-Commerce Funnel Analysis -->
+      <!-- Featured 01 — Online Retail CRM Analytics -->
+      <a class="project-card" href="https://taofeeksalami.com/online-retail-crm-analytics/" target="_blank">
+        <div class="project-thumb thumb-crm">
+          <div class="thumb-title">Revenue at Risk<br/><span>Online Retail</span><br/>CRM</div>
+          <div class="thumb-stats">
+            <div><div class="thumb-stat-number">£242,648</div><div class="thumb-stat-label">Revenue at risk</div></div>
+            <div><div class="thumb-stat-number">37 of 4,247</div><div class="thumb-stat-label">More likely gone</div></div>
+            <div><div class="thumb-stat-number">0.983</div><div class="thumb-stat-label">Holdout check</div></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-badges">
+            <span class="badge badge-sql">SQL</span>
+            <span class="badge badge-duckdb">DuckDB</span>
+            <span class="badge badge-python">Python</span>
+            <span class="badge badge-tableau">Tableau</span>
+            <span class="badge badge-complete">Complete</span>
+          </div>
+          <div class="project-title">Online Retail CRM — Revenue at Risk by Segment</div>
+          <div class="project-desc">Sizes how much of a UK online retailer's past-year revenue sits with customers who are probably no longer active, using a purchase model checked on six months it had not seen (7,591 predicted against 7,720 actual purchases). An estimated £242,648 (3.04%) is at risk, spread across many customers: only 37 of 4,247 are more likely gone than still buying. Recommends protecting the 993 Champions, who hold 67.56% of the year's revenue, and personal win-back for At risk (high value) customers.</div>
+          <div class="project-footer">
+            <span class="project-link">View Project →</span>
+            <span class="project-number">01</span>
+          </div>
+        </div>
+      </a>
+      <!-- Featured 02 — GA4 E-Commerce Funnel Analysis -->
       <a class="project-card" href="https://taofeeksalami.com/ga4-ecommerce-funnel-analysis/" target="_blank">
         <div class="project-thumb thumb-ga4">
           <div class="thumb-title">GA4 Funnel<br/><span>Where to Test</span><br/>First</div>
@@ -741,11 +770,11 @@
           <div class="project-desc">Finds where the Google Merchandise Store's GA4 sample loses the most sessions and which visitor group falls short there, under rules fixed before the data was examined. 78.61% of 360,129 sessions end without viewing an item; new-visitor sessions view an item at 19.97% against 25.13% for returning sessions, the only one of eight segment gaps that meets the rules, holding in both sensitivity checks. Recommends an A/B test at the product-view step for new visitors.</div>
           <div class="project-footer">
             <span class="project-link">View Project →</span>
-            <span class="project-number">01</span>
+            <span class="project-number">02</span>
           </div>
         </div>
       </a>
-      <!-- Featured 02 — Cookie Cats A/B Test -->
+      <!-- Featured 03 — Cookie Cats A/B Test -->
       <a class="project-card" href="https://harjiiboss.github.io/cookie-cats-ab-test" target="_blank">
         <div class="project-thumb thumb-cookie">
           <div class="thumb-title">Cookie Cats<br/><span>A/B Test</span><br/>First-Gate Placement</div>
@@ -767,11 +796,11 @@
           <div class="project-desc">Decides whether a mobile game's first progression gate should move from level 30 to level 40, using decision rules set before the data was examined. 7-day retention was 0.8 percentage points lower at level 40 (95% interval 0.3 to 1.3 points lower), so the gate stays at level 30. The result held under a bootstrap interval and three sensitivity checks, with the limits of a causal reading stated alongside it.</div>
           <div class="project-footer">
             <span class="project-link">View Project →</span>
-            <span class="project-number">02</span>
+            <span class="project-number">03</span>
           </div>
         </div>
       </a>
-      <!-- Featured 03 — Fintech Credit Risk Analysis -->
+      <!-- Featured 04 — Fintech Credit Risk Analysis -->
       <a class="project-card" href="https://harjiiboss.github.io/fintech-credit-risk-analysis" target="_blank">
         <div class="project-thumb thumb-fintech">
           <div class="thumb-title">Fintech<br/><span>Credit Risk</span><br/>Analysis</div>
@@ -793,35 +822,10 @@
           <div class="project-desc">Bureau-independent credit risk segmentation across 149,999 borrowers — SQL, Python behavioural risk scoring and a custom Exposure Index, with a logistic regression scoring AUC 0.83 on held-out data. Borrowers Critical on both risk and exposure defaulted at 55.0%, and placeholder delinquency codes were the strongest single risk signal (54.65%).</div>
           <div class="project-footer">
             <span class="project-link">View Project →</span>
-            <span class="project-number">03</span>
-          </div>
-        </div>
-      </a>
-      <!-- Featured 04 — Telco Customer Churn Analysis -->
-      <a class="project-card" href="https://harjiiboss.github.io/Telco_Customer_Churn_Analysis" target="_blank">
-        <div class="project-thumb thumb-telco">
-          <div class="thumb-title">Telco<br/><span>Customer Churn</span><br/>Analysis</div>
-          <div class="thumb-stats">
-            <div><div class="thumb-stat-number">26.54%</div><div class="thumb-stat-label">Churn rate</div></div>
-            <div><div class="thumb-stat-number">£1.67M</div><div class="thumb-stat-label">Revenue lost to churn</div></div>
-            <div><div class="thumb-stat-number">814</div><div class="thumb-stat-label">High-risk customers</div></div>
-          </div>
-        </div>
-        <div class="project-body">
-          <div class="project-badges">
-            <span class="badge badge-sql">SQL</span>
-            <span class="badge badge-mysql">MySQL</span>
-            <span class="badge badge-excel">Excel</span>
-            <span class="badge badge-complete">Complete</span>
-          </div>
-          <div class="project-title">Telco Customer Churn Analysis</div>
-          <div class="project-desc">End-to-end churn analytics project across a three-pillar framework — Customer, Revenue, Risk — built on 22 SQL queries and a four-dashboard Excel reporting suite. Found that 55.5% of churners left in their first year, that churned customers accounted for 30.50% of monthly charges, and isolated an 814-customer profile churning at 69.53%.</div>
-          <div class="project-footer">
-            <span class="project-link">View Project →</span>
             <span class="project-number">04</span>
           </div>
         </div>
-        </a>
+      </a>
             </div>
   </section>
     <!-- ═══ CLIENT WORK ═══ -->
@@ -898,7 +902,32 @@
         <button class="filter-btn" data-filter="python">Python</button>
       </div>
     <div class="projects-grid reveal" id="additional-projects-grid">
-        <!-- Additional 01 — Superstore Database Sales Exploration II -->
+        <!-- Additional 01 — Telco Customer Churn Analysis -->
+      <a class="project-card" href="https://harjiiboss.github.io/Telco_Customer_Churn_Analysis" target="_blank" data-skills="sql visualisation">
+        <div class="project-thumb thumb-telco">
+          <div class="thumb-title">Telco<br/><span>Customer Churn</span><br/>Analysis</div>
+          <div class="thumb-stats">
+            <div><div class="thumb-stat-number">26.54%</div><div class="thumb-stat-label">Churn rate</div></div>
+            <div><div class="thumb-stat-number">£1.67M</div><div class="thumb-stat-label">Revenue lost to churn</div></div>
+            <div><div class="thumb-stat-number">814</div><div class="thumb-stat-label">High-risk customers</div></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-badges">
+            <span class="badge badge-sql">SQL</span>
+            <span class="badge badge-mysql">MySQL</span>
+            <span class="badge badge-excel">Excel</span>
+            <span class="badge badge-complete">Complete</span>
+          </div>
+          <div class="project-title">Telco Customer Churn Analysis</div>
+          <div class="project-desc">End-to-end churn analytics project across a three-pillar framework — Customer, Revenue, Risk — built on 22 SQL queries and a four-dashboard Excel reporting suite. Found that 55.5% of churners left in their first year, that churned customers accounted for 30.50% of monthly charges, and isolated an 814-customer profile churning at 69.53%.</div>
+          <div class="project-footer">
+            <span class="project-link">View Project →</span>
+            <span class="project-number">01</span>
+          </div>
+        </div>
+        </a>
+        <!-- Additional 02 — Superstore Database Sales Exploration II -->
         <a class="project-card" href="https://harjiiboss.github.io/Superstore_Database" target="_blank" data-skills="sql python">
         <div class="project-thumb thumb-superstore">
           <div class="thumb-title">Superstore<br/><span>Sales Database</span><br/>Exploration II</div>
@@ -919,11 +948,11 @@
           <div class="project-desc">End-to-end pipeline on a Canadian retail dataset (2009–2012, 8,399 order lines). Designed a normalised MySQL schema, built a Python/SQLAlchemy ETL pipeline from Excel, then answered 10 self-generated business questions with Pandas and Matplotlib. Uncovered that 50.8% of order lines lost money despite $14.9M in total revenue, while Furniture generated $5.18M in sales but only a 2.3% margin.</div>
           <div class="project-footer">
             <span class="project-link">View Project →</span>
-            <span class="project-number">01</span>
+            <span class="project-number">02</span>
           </div>
         </div>
         </a>
-        <!-- Additional 02 — Quantium Data Analytics Forage Simulation -->
+        <!-- Additional 03 — Quantium Data Analytics Forage Simulation -->
       <a class="project-card" href="https://harjiiboss.github.io/forage-quantium-data-analytics" target="_blank" data-skills="python visualisation">
         <div class="project-thumb thumb-quantium">
           <div class="thumb-title">Quantium<br/><span>Chip Category &</span><br/>Trial Store Uplift</div>
@@ -942,11 +971,11 @@
           <div class="project-desc">Cleaned 264,836 transactions to 246,740 chip purchases and merged them with 72,637 loyalty customer records, then built a correlation-based control store matching model to test trial layout uplift. Store 77 showed the largest uplift at +32.9% in sales, backing a client-facing recommendation for Quantium's Category Manager.</div>
           <div class="project-footer">
             <span class="project-link">View Project →</span>
-            <span class="project-number">02</span>
+            <span class="project-number">03</span>
           </div>
         </div>
         </a>
-        <!-- Additional 03 — Logistics Operations Performance Analysis -->
+        <!-- Additional 04 — Logistics Operations Performance Analysis -->
       <a class="project-card" href="https://harjiiboss.github.io/logistics-analysis" target="_blank" data-skills="python visualisation">
         <div class="project-thumb thumb-logistics">
           <div class="thumb-title">Logistics<br/><span>Operations</span><br/>Performance Analysis</div>
@@ -966,11 +995,11 @@
           <div class="project-desc">Analysed 85,000+ trip records across 14 tables. Found a 44.6% on-time delivery rate with no driver standing out beyond chance (p = 0.41), and traced an apparent −609% route loss to a faulty fuel join: every route keeps 59–78% of revenue after fuel. Delivered through a Tableau dashboard.</div>
           <div class="project-footer">
             <span class="project-link">View Project →</span>
-            <span class="project-number">03</span>
+            <span class="project-number">04</span>
           </div>
         </div>
         </a>
-        <!-- Additional 04 — Employee Performance Analysis -->
+        <!-- Additional 05 — Employee Performance Analysis -->
       <a class="project-card" href="https://harjiiboss.github.io/Employee-Performance-Sales-Analysis" target="_blank" data-skills="sql">
         <div class="project-thumb thumb-employee">
           <div class="thumb-title">Employee<br/><span>Performance &</span><br/>Sales Analysis</div>
@@ -991,11 +1020,11 @@
           <div class="project-desc">Evaluates workload balance across employees, customer coverage and supplier geographic concentration. The top three employees processed 51% of orders, the busiest handled 6.7× as many as the least busy, and 82% of same-country supplier pairs are in the USA and Europe.</div>
           <div class="project-footer">
             <span class="project-link">View Project →</span>
-            <span class="project-number">04</span>
+            <span class="project-number">05</span>
           </div>
         </div>
         </a>
-        <!-- Additional 05 — Northwind Customer Analysis -->
+        <!-- Additional 06 — Northwind Customer Analysis -->
       <a class="project-card" href="https://harjiiboss.github.io/northwind-customer-analysis" target="_blank" data-skills="sql">
         <div class="project-thumb thumb-northwind">
           <div class="thumb-title">Northwind<br/><span>Customer &</span><br/>Product Analysis</div>
@@ -1015,7 +1044,7 @@
           <div class="project-desc">Evaluates customer concentration risk, pricing imbalance, and revenue dependency within a wholesale distribution environment. Identified 17 inactive accounts representing untapped revenue and pricing outliers skewing the catalogue average.</div>
           <div class="project-footer">
             <span class="project-link">View Project →</span>
-            <span class="project-number">05</span>
+            <span class="project-number">06</span>
           </div>
         </div>
       </a>
