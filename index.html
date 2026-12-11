@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Taofeek Salami — Data Analyst Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wght@700;800;900&family=DM+Mono:wght@300;400;500&family=Public+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
     :root {
       --bg: #0d0f14;
@@ -24,7 +24,7 @@
     body {
       background: var(--bg);
       color: var(--text);
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Public Sans', sans-serif;
       font-weight: 300;
       line-height: 1.7;
       overflow-x: hidden;
@@ -50,16 +50,6 @@
       padding: 6rem 8vw 4rem;
       overflow: hidden;
       z-index: 1;
-    }
-    header::after {
-      content: '';
-      position: absolute;
-      top: -10%;
-      right: -5%;
-      width: 700px;
-      height: 700px;
-      background: radial-gradient(circle, rgba(212,175,55,0.08) 0%, transparent 70%);
-      pointer-events: none;
     }
     .hero-content { max-width: 640px; flex: 1 1 560px; position: relative; z-index: 1; }
     .hero-portrait-wrap {
@@ -90,7 +80,7 @@
       animation: fadeUp 0.6s ease both;
     }
     h1 {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: clamp(3rem, 7vw, 6.5rem);
       font-weight: 900;
       line-height: 1.0;
@@ -178,7 +168,7 @@
       margin-bottom: 1rem;
     }
     h2 {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: clamp(1.8rem, 3vw, 2.8rem);
       font-weight: 700;
       margin-bottom: 2rem;
@@ -285,7 +275,7 @@
     .thumb-playbook::after { content:''; position:absolute; top:-20%; right:-5%; width:220px; height:220px; background:radial-gradient(circle, rgba(212,175,55,0.16) 0%, transparent 70%); pointer-events:none; }
     .thumb-client::after { content:''; position:absolute; top:-20%; right:-5%; width:220px; height:220px; background:radial-gradient(circle, rgba(123,196,127,0.16) 0%, transparent 70%); pointer-events:none; }
     .thumb-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1.3rem;
       font-weight: 900;
       color: var(--text);
@@ -302,7 +292,7 @@
       z-index: 1;
     }
     .thumb-stat-number {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1.3rem;
       font-weight: 900;
       color: var(--accent);
@@ -349,7 +339,7 @@
     .badge-duckdb   { color: var(--accent2); border-color: rgba(126,184,201,0.3); background: rgba(126,184,201,0.07); }
     .badge-complete { color: var(--green);  border-color: rgba(109,191,138,0.3); background: rgba(109,191,138,0.07); }
     .project-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1.2rem;
       font-weight: 700;
       margin-bottom: 0.8rem;
@@ -385,7 +375,7 @@
     }
     .project-card:hover .project-link { gap: 0.8rem; }
     .project-number {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1.8rem;
       font-weight: 900;
       color: var(--border);
@@ -437,7 +427,7 @@
     .programme-card {
     background: var(--surface);
     border: 1px solid var(--border);
-    border-left: 3px solid var(--accent2);
+    border: 1px solid var(--accent2);
     padding: 2rem;
     display: flex;
     align-items: flex-start;
@@ -449,7 +439,7 @@
   }
     .programme-card:hover { background: var(--surface2); }
     .programme-icon {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 2.5rem;
       font-weight: 900;
       color: var(--accent2);
@@ -465,7 +455,7 @@
       margin-bottom: 0.5rem;
     }
     .programme-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1.15rem;
       font-weight: 700;
       color: var(--text);
@@ -509,7 +499,7 @@
       position: relative;
       z-index: 1;
     }
-    .footer-name { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--accent); }
+    .footer-name { font-family: 'Anybody', sans-serif; font-size: 1rem; color: var(--accent); }
     .footer-links { display: flex; gap: 1.5rem; }
     .footer-link {
       font-family: 'DM Mono', monospace;
@@ -562,7 +552,7 @@
   }
   
   .service-title {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Anybody', sans-serif;
     font-size: 1.25rem;
     font-weight: 700;
     color: var(--text);
@@ -602,27 +592,24 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
       .reveal { opacity: 1; transform: none; }
     }
+  
+    /* Type and layout (audit items 9, 12) */
+    h1, h2 { font-weight: 900; letter-spacing: -0.01em; }
+    .tool-line { font-size: 0.95rem; color: var(--muted); margin: 1.2rem 0 0; max-width: 60ch; }
   </style>
   </head>
   <body>
 <!-- ═══ HERO ═══ -->
 <header>
   <div class="hero-content">
-    <div class="hero-tag">Data Analyst · Credit Risk, Product & CRM Analytics</div>
     <h1>Taofeek<br/><span class="name-highlight">Salami</span></h1>
     <p class="hero-text">
-      I analyse customer, credit risk, and product data to uncover default risk, churn, and growth opportunities. Using SQL, Python, Excel, and Tableau, I transform raw data into actionable insights, validating findings with statistical analysis and experimentation to help businesses understand what is happening, why it is happening, and where action is needed.
+      I analyse customer, credit risk, and product data to uncover default risk, churn, and growth opportunities. In my latest project, a purchase model tested on six months of data it had never seen showed that a simple 281-day inactivity rule counted 1,860 customers as lost where the model rated 217 as more likely gone.
     </p>
     <p class="hero-text hero-availability">
       Open to global remote Data Analyst, contract, and project-based analytics opportunities.
     </p>
-    <div class="skill-tags">
-      <span class="skill-tag">SQL · MySQL · PostgreSQL · BigQuery · DuckDB</span>
-      <span class="skill-tag">Microsoft Excel</span>
-      <span class="skill-tag">Tableau</span>
-      <span class="skill-tag">Python · Pandas</span>
-      <span class="skill-tag">Git · GitHub</span>
-    </div>
+    <p class="tool-line">Tools: SQL (MySQL, PostgreSQL, BigQuery, DuckDB), Python with pandas, Excel, Tableau, Git and GitHub.</p>
     <div class="hero-links">
       <a class="hero-link" href="https://linkedin.com/in/taofeek-salami-460a93245" target="_blank">LinkedIn</a>
       <a class="hero-link" href="https://github.com/HarjiiBoss" target="_blank">GitHub</a>
@@ -637,7 +624,6 @@
   <main>
     <!-- ═══ HOW I CAN HELP ═══ -->
     <section>
-      <div class="section-label reveal">What I Do</div>
   
       <h2 class="reveal">How I Can Help</h2>
   
@@ -727,7 +713,6 @@
     </section>
     <!-- ═══ FEATURED WORK ═══ -->
     <section>
-      <div class="section-label">Portfolio</div>
       <h2>Featured Case Studies</h2>
       <p class="featured-note reveal">A selection of projects demonstrating how I apply data analytics to solve Credit Risk, Product, and CRM challenges across Fintech, E-commerce, Online Retail, and Mobile Gaming.</p>
     <div class="projects-grid reveal" id="featured-projects-grid">
@@ -839,7 +824,6 @@
   </section>
     <!-- ═══ CLIENT WORK ═══ -->
     <section>
-      <div class="section-label">Experience</div>
       <h2>Client Work</h2>
       <p class="featured-note reveal">Paid analysis delivered to a client. Details are anonymised and no data is shared, as agreed with the client.</p>
     <div class="projects-grid reveal" id="client-work-grid" style="max-width:440px; grid-template-columns:1fr;">
@@ -870,7 +854,6 @@
   </section>
     <!-- ═══ HOW I WORK ═══ -->
     <section>
-      <div class="section-label reveal">How I Work</div>
       <h2 class="reveal">Data Analysis Playbook</h2>
       <p class="featured-note reveal">The public standard every project on this page follows, with automated checks that verify each published figure.</p>
     <div class="projects-grid reveal" id="playbook-grid" style="max-width:440px; grid-template-columns:1fr;">
@@ -901,7 +884,6 @@
   </section>
     <!-- ═══ ADDITIONAL PROJECTS ═══ -->
     <section>
-      <div class="section-label">Portfolio</div>
       <h2>Additional Projects</h2>
       <p class="featured-note reveal">Supporting work that broadens the SQL, Python, and Excel foundation behind the featured projects above.</p>
       <div class="filter-bar reveal">
@@ -1061,7 +1043,6 @@
   </section>
      <!-- ═══ DATACAMP CERTIFICATION ═══ -->
   <section>
-    <div class="section-label reveal">Professional Certification</div>
     <h2 class="reveal">DataCamp — Associate Data Analyst</h2>
 
     <div class="programme-card reveal">
@@ -1093,7 +1074,6 @@
   </section>
   <!-- ═══ 3MTT PROGRAMME ═══ -->
   <section>
-    <div class="section-label reveal">Professional Training</div>
     <h2 class="reveal">3MTT — Data Analysis &amp; Visualization</h2>
 
     <div class="programme-card reveal">
@@ -1130,7 +1110,6 @@
   </section>
   <!-- ═══ TRAINING PROGRAMME ═══ -->
 <section>
-  <div class="section-label reveal">Professional Training</div>
   <h2 class="reveal">TS Academy — Data Analytics</h2>
 
   <div class="programme-card reveal">
@@ -1164,7 +1143,6 @@
   </section>
   <!-- ═══ FORAGE SIMULATIONS ═══ -->
   <section>
-    <div class="section-label">Job Simulations</div>
     <h2>Forage Virtual Experience Programs</h2>
     <div class="cert-grid reveal">
       <div class="cert-card">
@@ -1186,7 +1164,6 @@
   </section>
     <!-- ═══ CERTIFICATIONS ═══ -->
   <section>
-    <div class="section-label">Certifications</div>
     <h2>IBM SkillsBuild — 2026</h2>
     <div class="cert-grid reveal">
       <div class="cert-card">
