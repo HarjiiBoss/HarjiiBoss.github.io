@@ -589,6 +589,12 @@
       .nav-name { display: none; }
       .nav-links { gap: 0 1.25rem; }
     }
+      /* Hero on wide screens: photo starts level with the name; phones and tablets unchanged */
+    @media (min-width: 981px) {
+      header { display: grid; grid-template-columns: minmax(0, 640px) auto; align-content: center; align-items: start; }
+      /* 0.6rem = the empty space above the "T" in the heading */
+      .hero-portrait-wrap { width: clamp(220px, 24vw, 360px); margin-top: 0.6rem; }
+    }
   </style>
   </head>
   <body>
