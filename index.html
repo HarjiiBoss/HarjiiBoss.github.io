@@ -473,12 +473,8 @@
   .service-card {
     background: var(--surface);
     padding: 2rem;
-    transition: background 0.2s, transform 0.2s;
-  }
-  
-  .service-card:hover {
-    background: var(--surface2);
-    transform: translateY(-3px);
+    display: flex;
+    flex-direction: column;
   }
   
   .service-icon {
@@ -514,6 +510,8 @@
     position: relative;
     padding-left: 1.2rem;
     margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
   }
   
   .service-list li::before {
@@ -521,6 +519,26 @@
     position: absolute;
     left: 0;
     color: var(--accent);
+  }
+
+  /* Link to the project that shows the service; sits at the bottom of the card */
+  .service-proof {
+    margin-top: auto;
+    padding-top: 1rem;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: flex-end;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .service-proof:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  /* Laptops: titles, descriptions, lists and links line up across the four cards */
+  @media (min-width: 1100px) {
+    .services-grid { grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(5, auto); row-gap: 0; }
+    .service-card { display: grid; grid-row: span 5; grid-template-rows: subgrid; }
   }
     
     /* Accessibility (audit items 1, 2, 3) */
@@ -613,86 +631,61 @@
       <h2 class="reveal">How I Can Help</h2>
   
       <div class="services-grid reveal">
-  
         <!-- Credit Risk Analytics -->
         <div class="service-card">
           <div class="service-icon">01 · Credit Risk</div>
-  
-          <div class="service-title">
-            Credit Risk Analytics
-          </div>
-  
-          <div class="service-description">
-            Analyse borrower and loan data to find who is likely to default, how much exposure sits in each risk group, and where lending decisions need tighter checks.
-          </div>
-  
+          <h3 class="service-title">Credit Risk Analytics</h3>
+          <p class="service-description">Analyse borrower and loan data to find who is likely to default, how much could be lost, and where a lender could set its cut-off.</p>
           <ul class="service-list">
             <li>Default risk segmentation</li>
-            <li>Exposure analysis</li>
-            <li>Delinquency analysis</li>
-            <li>Logistic regression risk models</li>
+            <li>Delinquency and roll-rate analysis</li>
+            <li>Credit scoring with logistic regression</li>
+            <li>Cut-off options and expected loss</li>
           </ul>
+          <a class="service-proof" href="https://taofeeksalami.com/mortgage-credit-risk-expected-loss/" target="_blank">Mortgage Credit Risk →</a>
         </div>
-  
-        <!-- Product & Growth Analytics -->
+
+        <!-- Product Analytics -->
         <div class="service-card">
           <div class="service-icon">02 · Product</div>
-  
-          <div class="service-title">
-            Product & Growth Analytics
-          </div>
-  
-          <div class="service-description">
-            Analyse product usage and experiment data to identify what drives engagement, adoption, and growth, validated through statistical testing rather than assumption.
-          </div>
-  
+          <h3 class="service-title">Product Analytics</h3>
+          <p class="service-description">Analyse product usage and experiment data to find where users drop off, who comes back, and whether a change worked.</p>
           <ul class="service-list">
             <li>A/B testing</li>
-            <li>Feature adoption</li>
-            <li>Funnel & conversion analysis</li>
-            <li>Product engagement</li>
+            <li>Funnel and conversion analysis</li>
+            <li>Cohort retention</li>
+            <li>Test planning and decision rules</li>
           </ul>
+          <a class="service-proof" href="https://taofeeksalami.com/ga4-ecommerce-funnel-analysis/" target="_blank">GA4 E-Commerce Funnel →</a>
         </div>
-  
-        <!-- Customer & CRM Analytics -->
+
+        <!-- Customer and CRM Analytics -->
         <div class="service-card">
           <div class="service-icon">03 · Customers</div>
-  
-          <div class="service-title">
-            Customer & CRM Analytics
-          </div>
-  
-          <div class="service-description">
-            Analyse customer behaviour to identify churn risk, retention patterns, valuable segments, and revenue that may be at risk.
-          </div>
-  
+          <h3 class="service-title">Customer and CRM Analytics</h3>
+          <p class="service-description">Analyse customer behaviour to find who is going quiet, which segments matter most, and how much revenue is at risk.</p>
           <ul class="service-list">
-            <li>Churn analysis</li>
-            <li>Customer retention</li>
-            <li>Customer segmentation</li>
+            <li>Churn and retention analysis</li>
+            <li>Customer segmentation (RFM)</li>
+            <li>Customer value forecasting</li>
             <li>Revenue at risk</li>
           </ul>
+          <a class="service-proof" href="https://taofeeksalami.com/online-retail-crm-analytics/" target="_blank">Online Retail CRM →</a>
         </div>
-  
-        <!-- Data Analysis & Reporting -->
+
+        <!-- Reporting and Excel Systems -->
         <div class="service-card">
           <div class="service-icon">04 · Reporting</div>
-  
-          <div class="service-title">
-            Data Analysis & Reporting
-          </div>
-  
-          <div class="service-description">
-            Move from raw data to structured analysis, reporting, and visualisation that shows where revenue grows, where profit is lost, and how the business is performing.
-          </div>
-  
+          <h3 class="service-title">Reporting and Excel Systems</h3>
+          <p class="service-description">Turn raw data into reports, dashboards, slides and working files that a team can use and check for itself.</p>
           <ul class="service-list">
-            <li>SQL analysis</li>
-            <li>Excel reports and dashboards</li>
-            <li>Tableau dashboards</li>
+            <li>SQL and Python data cleaning and analysis</li>
+            <li>Excel and Tableau dashboards</li>
+            <li>Excel tools with VBA</li>
+            <li>Slide presentations for decision-makers</li>
             <li>Survey analysis and statistical testing</li>
-            <li>Python data pipelines</li>
           </ul>
+          <a class="service-proof" href="#client-work">Client Work →</a>
         </div>
       </div>
     </section>
